@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.deploy
+*.mp4
+*.pdf
+.git
+.gitignore

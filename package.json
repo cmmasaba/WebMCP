@@ -1,0 +1,35 @@
+{
+  "name": "admin-fn-web-mcp",
+  "version": "1.0.0",
+  "description": "Web MCP server exposing e-commerce website functionality as agent tools",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "functions-framework --target=webMcp --source=dist",
+    "dev": "ts-node src/index.ts",
+    "test": "tsc --noEmit",
+    "gcp-build": "npm run build",
+    "deploy": "bash deploy.sh",
+    "deploy:all": "bash deploy.sh ${npm_config_env:-test} all",
+    "generate-schemas": "ts-node scripts/generate-json-schemas.ts",
+    "serve-prototype": "npx serve prototype -l 8080",
+    "prototype": "npm run generate-schemas && npm run serve-prototype"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^5.0.2",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "zod": "^3.24.4"
+  }
+}

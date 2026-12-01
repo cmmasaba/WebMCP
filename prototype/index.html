@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="model-context" content="supported">
+  <title>Demo Shop – Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo">DEMO <span>SHOP</span></a>
+      <nav class="header-nav">
+        <a href="#">Kundenservice</a>
+        <a href="#">Mein Konto</a>
+        <a href="#">Warenkorb (0)</a>
+      </nav>
+    </div>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="category.html?category=damen">Damen</a></li>
+        <li><a href="category.html?category=herren">Herren</a></li>
+        <li><a href="category.html?category=kinder">Kinder</a></li>
+        <li><a href="category.html?category=garten">Garten &amp; Freizeit</a></li>
+        <li><a href="category.html?category=haushalt">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Willkommen bei Demo Shop</h1>
+
+    <!-- Promotional Banners -->
+    <section>
+      <div class="banner-grid">
+        <div class="banner-card">
+          <img src="https://placehold.co/800x300/e94560/fff?text=Summer+Sale" alt="Summer Sale">
+          <div class="banner-overlay">Summer Sale – bis zu 50% Rabatt</div>
+        </div>
+        <div class="banner-card">
+          <img src="https://placehold.co/800x300/1a1a2e/fff?text=Neue+Kollektion" alt="Neue Kollektion">
+          <div class="banner-overlay">Neue Kollektion Herbst/Winter</div>
+        </div>
+        <div class="banner-card">
+          <img src="https://placehold.co/800x300/16213e/fff?text=Gratis+Versand" alt="Gratis Versand">
+          <div class="banner-overlay">Gratis Versand ab CHF 75</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section>
+      <h2 class="page-title" style="font-size:1.2rem; margin-top:16px;">Beliebte Produkte</h2>
+      <div class="product-grid">
+        <div class="product-card" onclick="location.href='product.html?product=WJ-001'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Winterjacke" alt="Winterjacke">
+          <div class="product-info">
+            <div class="product-title">Winterjacke Herren</div>
+            <div class="product-price">CHF 129.90</div>
+          </div>
+        </div>
+        <div class="product-card" onclick="location.href='product.html?product=WS-002'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Wanderschuhe" alt="Wanderschuhe">
+          <div class="product-info">
+            <div class="product-title">Wanderschuhe Damen</div>
+            <div class="product-price">CHF 89.90</div>
+          </div>
+        </div>
+        <div class="product-card" onclick="location.href='product.html?product=RJ-003'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Regenjacke" alt="Regenjacke">
+          <div class="product-info">
+            <div class="product-title">Regenjacke Kinder</div>
+            <div class="product-price">CHF 49.90</div>
+          </div>
+        </div>
+        <div class="product-card" onclick="location.href='product.html?product=LS-004'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Laufschuhe" alt="Laufschuhe">
+          <div class="product-info">
+            <div class="product-title">Laufschuhe Sport</div>
+            <div class="product-price">CHF 119.00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WebMCP Tool Indicator -->
+    <div id="webmcp-tools"></div>
+  </main>
+
+  <footer class="site-footer">
+    Demo Shop &ndash; WebMCP Prototype &ndash; Proof of Concept
+  </footer>
+
+  <script src="js/mock-data.js"></script>
+  <script src="js/webmcp-register.js"></script>
+  <script src="js/home-tools.js"></script>
+</body>
+</html>

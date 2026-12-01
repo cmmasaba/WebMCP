@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="model-context" content="supported">
+  <title>Demo Shop – Kategorie</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo">DEMO <span>SHOP</span></a>
+      <nav class="header-nav">
+        <a href="#">Kundenservice</a>
+        <a href="#">Mein Konto</a>
+        <a href="#">Warenkorb (0)</a>
+      </nav>
+    </div>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="category.html?category=damen">Damen</a></li>
+        <li><a href="category.html?category=herren">Herren</a></li>
+        <li><a href="category.html?category=kinder">Kinder</a></li>
+        <li><a href="category.html?category=garten">Garten &amp; Freizeit</a></li>
+        <li><a href="category.html?category=haushalt">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>&rsaquo;</span> <span id="category-name">Schuhe</span>
+    </div>
+
+    <div class="category-layout">
+      <!-- Sidebar -->
+      <aside class="category-sidebar">
+        <h3>Kategorien</h3>
+        <ul class="category-list">
+          <li><a href="category.html?category=damen">Damen</a>
+            <ul class="category-children">
+              <li><a href="category.html?category=damen-schuhe">Schuhe</a></li>
+              <li><a href="category.html?category=damen-jacken">Jacken</a></li>
+            </ul>
+          </li>
+          <li><a href="category.html?category=herren">Herren</a>
+            <ul class="category-children">
+              <li><a href="category.html?category=herren-schuhe">Schuhe</a></li>
+              <li><a href="category.html?category=herren-jacken">Jacken</a></li>
+            </ul>
+          </li>
+          <li><a href="category.html?category=kinder">Kinder</a></li>
+          <li><a href="category.html?category=garten">Garten &amp; Freizeit</a></li>
+          <li><a href="category.html?category=haushalt">Haushalt</a></li>
+        </ul>
+      </aside>
+
+      <!-- Product Listing -->
+      <section>
+        <h1 class="page-title" id="listing-title">Produkte</h1>
+        <div class="product-grid">
+          <div class="product-card" onclick="location.href='product.html?product=SC-101'">
+            <img src="https://placehold.co/300x400/ddd/666?text=Sneaker" alt="Sneaker">
+            <div class="product-info">
+              <div class="product-title">Sneaker Classic</div>
+              <div class="product-price">CHF 79.90</div>
+              <div class="product-sku">SC-101</div>
+            </div>
+          </div>
+          <div class="product-card" onclick="location.href='product.html?product=SL-102'">
+            <img src="https://placehold.co/300x400/ddd/666?text=Stiefel" alt="Stiefel">
+            <div class="product-info">
+              <div class="product-title">Stiefel Leder</div>
+              <div class="product-price">CHF 149.90</div>
+              <div class="product-sku">SL-102</div>
+            </div>
+          </div>
+          <div class="product-card" onclick="location.href='product.html?product=SS-103'">
+            <img src="https://placehold.co/300x400/ddd/666?text=Sandalen" alt="Sandalen">
+            <div class="product-info">
+              <div class="product-title">Sandalen Sommer</div>
+              <div class="product-price">CHF 59.90</div>
+              <div class="product-sku">SS-103</div>
+            </div>
+          </div>
+          <div class="product-card" onclick="location.href='product.html?product=WS-002'">
+            <img src="https://placehold.co/300x400/ddd/666?text=Wanderschuhe" alt="Wanderschuhe">
+            <div class="product-info">
+              <div class="product-title">Wanderschuhe Damen</div>
+              <div class="product-price">CHF 89.90</div>
+              <div class="product-sku">WS-002</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- WebMCP Tool Indicator -->
+    <div id="webmcp-tools"></div>
+  </main>
+
+  <footer class="site-footer">
+    Demo Shop &ndash; WebMCP Prototype &ndash; Proof of Concept
+  </footer>
+
+  <script>
+    // Display category name from URL
+    const params = new URLSearchParams(window.location.search);
+    const category = params.get('category') || 'schuhe';
+    const nameMap = { damen: 'Damen', herren: 'Herren', kinder: 'Kinder', garten: 'Garten & Freizeit', haushalt: 'Haushalt', 'damen-schuhe': 'Damen > Schuhe', 'damen-jacken': 'Damen > Jacken', 'herren-schuhe': 'Herren > Schuhe', 'herren-jacken': 'Herren > Jacken' };
+    const displayName = nameMap[category] || category;
+    document.getElementById('category-name').textContent = displayName;
+    document.getElementById('listing-title').textContent = displayName;
+  </script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/webmcp-register.js"></script>
+  <script src="js/category-tools.js"></script>
+</body>
+</html>

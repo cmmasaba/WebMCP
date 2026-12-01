@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="model-context" content="supported">
+  <title>Demo Shop – Produkt</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo">DEMO <span>SHOP</span></a>
+      <nav class="header-nav">
+        <a href="#">Kundenservice</a>
+        <a href="#">Mein Konto</a>
+        <a href="#">Warenkorb (0)</a>
+      </nav>
+    </div>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="category.html?category=damen">Damen</a></li>
+        <li><a href="category.html?category=herren">Herren</a></li>
+        <li><a href="category.html?category=kinder">Kinder</a></li>
+        <li><a href="category.html?category=garten">Garten &amp; Freizeit</a></li>
+        <li><a href="category.html?category=haushalt">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>&rsaquo;</span>
+      <a href="category.html?category=herren">Herren</a> <span>&rsaquo;</span>
+      <span id="product-breadcrumb">Winterjacke Herren</span>
+    </div>
+
+    <div class="product-detail">
+      <div>
+        <img src="https://placehold.co/600x800/ddd/666?text=Winterjacke+Detail" alt="Winterjacke Herren" id="product-image">
+      </div>
+      <div class="detail-info">
+        <h1 id="product-title">Winterjacke Herren – Wasserdicht & Warm</h1>
+        <div class="detail-price" id="product-price">CHF 129.90</div>
+        <span class="availability" id="product-availability">In Stock</span>
+
+        <p class="detail-description" id="product-description" style="margin-top:16px;">
+          Hochwertige Winterjacke mit Daunen-Isolation und wasserdichter Aussenhülle.
+          Perfekt für kalte Wintertage. Atmungsaktiv und winddicht mit verstellbarer Kapuze.
+        </p>
+
+        <dl class="detail-meta">
+          <dt>Artikel-Nr.</dt>
+          <dd id="product-sku">WJ-001</dd>
+
+          <dt>Grössen</dt>
+          <dd id="product-sizes">S, M, L, XL, XXL</dd>
+
+          <dt>Farben</dt>
+          <dd id="product-colors">Schwarz, Navy, Dunkelgrün</dd>
+        </dl>
+
+        <button style="background:#e94560; color:#fff; border:none; padding:12px 32px; border-radius:6px; font-size:1rem; cursor:pointer; margin-top:16px;">
+          In den Warenkorb
+        </button>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section style="margin-top:40px;">
+      <h2 class="page-title" style="font-size:1.2rem;">Das könnte Ihnen auch gefallen</h2>
+      <div class="product-grid">
+        <div class="product-card" onclick="location.href='product.html?product=WS-002'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Wanderschuhe" alt="Wanderschuhe">
+          <div class="product-info">
+            <div class="product-title">Wanderschuhe Damen</div>
+            <div class="product-price">CHF 89.90</div>
+          </div>
+        </div>
+        <div class="product-card" onclick="location.href='product.html?product=RJ-003'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Regenjacke" alt="Regenjacke">
+          <div class="product-info">
+            <div class="product-title">Regenjacke Kinder</div>
+            <div class="product-price">CHF 49.90</div>
+          </div>
+        </div>
+        <div class="product-card" onclick="location.href='product.html?product=LS-004'">
+          <img src="https://placehold.co/300x400/ddd/666?text=Laufschuhe" alt="Laufschuhe">
+          <div class="product-info">
+            <div class="product-title">Laufschuhe Sport</div>
+            <div class="product-price">CHF 119.00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WebMCP Tool Indicator -->
+    <div id="webmcp-tools"></div>
+  </main>
+
+  <footer class="site-footer">
+    Demo Shop &ndash; WebMCP Prototype &ndash; Proof of Concept
+  </footer>
+
+  <script>
+    // Display product ID from URL
+    const params = new URLSearchParams(window.location.search);
+    const productId = params.get('product') || 'WJ-001';
+    document.getElementById('product-sku').textContent = productId;
+  </script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/webmcp-register.js"></script>
+  <script src="js/product-tools.js"></script>
+</body>
+</html>
